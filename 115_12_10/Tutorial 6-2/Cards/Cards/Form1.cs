@@ -74,5 +74,10 @@ namespace Cards
             // Close the form.
             this.Close();
         }
+
+        private void cardListBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

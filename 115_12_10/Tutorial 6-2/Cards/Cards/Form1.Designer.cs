@@ -55,6 +55,7 @@
             this.cardListBox.Name = "cardListBox";
             this.cardListBox.Size = new System.Drawing.Size(340, 147);
             this.cardListBox.TabIndex = 3;
+            this.cardListBox.SelectedIndexChanged += new System.EventHandler(this.cardListBox_SelectedIndexChanged);
             // 
             // showCardButton
             // 
